@@ -1,0 +1,239 @@
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+body {
+  font-family: Georgia, serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+h2 {
+  color: #800000; /* Royal Maroon */
+  margin-bottom: 20px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  background-color: #1c1c1c !important;
+}
+
+.navbar-brand {
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #d4af37 !important; /* Gold */
+}
+
+/* =========================
+   BANNER SECTION (FULL IMAGE)
+========================= */
+
+.banner {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Dark overlay */
+.banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* Text on image */
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.banner-content h1 {
+  font-size: 3rem;
+}
+
+.banner-content p {
+  font-size: 1.2rem;
+}
+
+/* =========================
+   BUTTON STYLE
+========================= */
+
+.btn-warning {
+  background-color: #d4af37;
+  border: none;
+  color: black;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-warning:hover {
+  background-color: #b8952f;
+  color: white;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.container p {
+  text-align: justify;
+  font-size: 16px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+  border: none;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background-color: #1c1c1c;
+  color: white;
+  font-size: 14px;
+}
+
+footer small {
+  color: #cccccc;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .banner-content h1 {
+    font-size: 2rem;
+  }
+
+  .banner-content p {
+    font-size: 1rem;
+  }
+}
+.gallery-img {
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.gallery-img {
+  width: 100%;
+  height: 250px;       /* Same height for all */
+  object-fit: cover;   /* Crop properly */
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.history-img {
+  width: 100%;
+  height: 300px;       /* Make all same height */
+  object-fit: cover;   /* Crop properly */
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.history-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+body {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+#topBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none;
+  background-color: #d4af37;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 99;
+}
+
+#topBtn:hover {
+  background-color: #b8952f;
+}
+.nav-link {
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #d4af37;
+  left: 0;
+  bottom: 0;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
